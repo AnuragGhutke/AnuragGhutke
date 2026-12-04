@@ -41,18 +41,15 @@
 - 🔐 <a href="https://mern-authz.vercel.app">MERN Authentication</a> — Authentication with JWT, OTP and email verification.
 - 🎨 <a href="https://zentryuix.vercel.app">AwwwardsW</a> — Animated frontend experience using GSAP.
 
-<h2>📊 GitHub Statistics</h2>
+<h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anurag-ghutke&show_icons=true&bg_color=0D1117&title_color=00C8FF&icon_color=00C8FF&text_color=FFFFFF&hide_border=true" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AnuragGhutke&show_icons=true&theme=tokyonight&hide_border=true" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnuragGhutke&layout=compact&theme=tokyonight&hide_border=true" height="180" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anurag-ghutke&layout=compact&bg_color=0D1117&title_color=00C8FF&text_color=FFFFFF&hide_border=true" height="180" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=anurag-ghutke&background=0D1117&ring=00C8FF&fire=00C8FF&currStreakLabel=00C8FF&sideLabels=FFFFFF&dates=888888&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=AnuragGhutke&theme=tokyonight&hide_border=true" />
 </p>
 
 <h2 align="center">🤝 Let's Connect</h2>

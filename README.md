@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&pause=1000&color=AD55F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Anurag+%F0%9F%91%8B;Full-Stack+Developer;MERN+Stack+Developer;Building+Cool+Web+Experiences" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&pause=1000&color=00C8FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Anurag+%F0%9F%91%8B;Full-Stack+Developer;MERN+Stack+Developer;Building+Cool+Web+Experiences" alt="Typing SVG" />
 </h1>
 
 <h3 align="center">Full-Stack Developer | MERN Stack</h3>
@@ -61,5 +61,5 @@
 </p>
 
 <h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=AD55F7&center=true&vCenter=true&width=450&lines=Code.+Build.+Learn.+Repeat.;Thanks+for+visiting+my+profile!+%F0%9F%91%8B" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=00C8FF&center=true&vCenter=true&width=450&lines=Code.+Build.+Learn.+Repeat.;Thanks+for+visiting+my+profile!+%F0%9F%91%8B" />
 </h3>

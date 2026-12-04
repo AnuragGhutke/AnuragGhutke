@@ -44,12 +44,15 @@
 <h2>📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=anurag-ghutke&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anurag-ghutke&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=anurag-ghutke&show_icons=true&bg_color=0D1117&title_color=00C8FF&icon_color=00C8FF&text_color=FFFFFF&hide_border=true" height="180" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=anurag-ghutke&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anurag-ghutke&layout=compact&bg_color=0D1117&title_color=00C8FF&text_color=FFFFFF&hide_border=true" height="180" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=anurag-ghutke&background=0D1117&ring=00C8FF&fire=00C8FF&currStreakLabel=00C8FF&sideLabels=FFFFFF&dates=888888&hide_border=true" />
 </p>
 
 <h2 align="center">🤝 Let's Connect</h2>
@@ -57,7 +60,7 @@
 <p align="center">
   <a href="mailto:anurag135ghutke@gmail.com">Email</a> •
   <a href="https://www.linkedin.com/in/anurag-ghutke">LinkedIn</a> •
-  <a href="https://github.com/anurag-ghutke">GitHub</a>
+  <a href="https://github.com/AnuragGhutke/">GitHub</a>
 </p>
 
 <h3 align="center">
